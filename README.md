@@ -106,6 +106,10 @@ Or run `/done-gate:init` and Claude writes one for you, based on your CI config.
 
 **Does it need jq, Python or Node?** No. It only needs bash and git.
 
+## Also see
+
+- [cpp-kit](https://github.com/Chokricheikh/cpp-kit): the C++ toolkit for Claude Code, with a compile gate for CMake, qmake/Qt and MSVC, plus sanitizers, crash triage, a CMake doctor and Qt support.
+
 ## Contributing
 
 PRs welcome, especially detection for more stacks. Run the tests with:
