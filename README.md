@@ -2,6 +2,8 @@
 
 # done-gate
 
+[![test](https://github.com/Chokricheikh/done-gate/actions/workflows/test.yml/badge.svg)](https://github.com/Chokricheikh/done-gate/actions)
+
 **Claude can't say "Done ✅" until your tests actually pass.**
 
 A zero-config Claude Code plugin that blocks Claude from finishing while your tests, lint or typecheck fail, and hands it the errors to fix.
