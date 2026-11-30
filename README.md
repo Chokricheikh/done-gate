@@ -111,6 +111,8 @@ Or run `/done-gate:init` and Claude writes one for you, based on your CI config.
 - [cpp-kit](https://github.com/Chokricheikh/cpp-kit): the C++ toolkit for Claude Code, with a compile gate for CMake, qmake/Qt and MSVC, plus sanitizers, crash triage, a CMake doctor and Qt support.
 - [perf-gate](https://github.com/Chokricheikh/perf-gate): blocks Claude when it makes your code slower, by benchmarking against the last commit (Google Benchmark, criterion, Go, pytest-benchmark, BenchmarkDotNet, vitest).
 
+- [token-doctor](https://github.com/Chokricheikh/token-doctor): find out where your Claude Code tokens go, by cause, and stop the waste (read guard, squeezed build/test output). 100% local.
+
 ## Contributing
 
 PRs welcome, especially detection for more stacks. Run the tests with:
