@@ -1,0 +1,12 @@
+{
+  "name": "done-gate",
+  "version": "0.1.0",
+  "description": "Claude can't say \"Done\" until your tests, lint and typecheck actually pass. Zero config, auto-detects your stack.",
+  "author": {
+    "name": "Chokricheikh"
+  },
+  "homepage": "https://github.com/Chokricheikh/done-gate",
+  "repository": "https://github.com/Chokricheikh/done-gate",
+  "license": "MIT",
+  "keywords": ["claude-code", "hooks", "tests", "quality-gate", "verification", "ci"]
+}

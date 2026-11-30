@@ -1,0 +1,13 @@
+{
+  "name": "done-gate",
+  "owner": {
+    "name": "Chokricheikh"
+  },
+  "plugins": [
+    {
+      "name": "done-gate",
+      "source": "./",
+      "description": "Claude can't say \"Done\" until your tests, lint and typecheck actually pass."
+    }
+  ]
+}
