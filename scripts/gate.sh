@@ -1,4 +1,8 @@
 #!/usr/bin/env bash
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Chokricheikh
+# done-gate - https://github.com/Chokricheikh/done-gate
+#
 # done-gate: Claude can't say "Done" until your checks actually pass.
 #
 # Modes:

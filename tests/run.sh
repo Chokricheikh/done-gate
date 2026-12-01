@@ -1,4 +1,8 @@
 #!/usr/bin/env bash
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Chokricheikh
+# done-gate - https://github.com/Chokricheikh/done-gate
+#
 # End-to-end tests for scripts/gate.sh using a throwaway git repo.
 set -u
 GATE="$(cd "$(dirname "$0")/.." && pwd)/scripts/gate.sh"
